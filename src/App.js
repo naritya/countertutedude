@@ -1,23 +1,27 @@
+import React, {useState} from "react"
 import logo from './logo.svg';
 import './App.css';
 
 function App() {
+
+  const [number, setNumber]= useState(0)
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h1>Assignment-2 Counter Application</h1>
+      <h2>Class and Functional Component</h2>
+      <div className="componentwrapper">
+      <button onClick={(e)=>setNumber((p)=>p+1)}>+</button>
+      {number>=0&&<h3>{number}</h3>}
+      {number==-1&&<h3>{"number cannot be less than 0"}</h3>}
+      <button onClick={(e)=>setNumber((p)=>
+        {
+          if(p>-1)
+            return p-1;
+          
+          else 
+            return p;
+        })}>-</button>
+        </div>
     </div>
   );
 }
