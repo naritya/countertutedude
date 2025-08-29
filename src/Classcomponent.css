@@ -1,0 +1,11 @@
+.Classcomponent{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+.componentwrapper{
+  display: flex;
+  
+}
